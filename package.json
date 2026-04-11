@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "dev": "cd events-management-system-main && npm run dev",
+    "build": "cd events-management-system-main && npm run build",
+    "start": "cd events-management-system-main && npm run start",
+    "lint": "cd events-management-system-main && npm run lint"
+  },
+  "dependencies": {
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwindcss": "^3.4.19"
+  }
+}
